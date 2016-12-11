@@ -11,8 +11,9 @@ The solution consists of the following:
 ***
 
 **Deploying the solution:**
-1. You can open the solution from GitHub or download a zip file containing the solution and then open it from Visual Studio.
-1. If you plan to modify or contribute to the project, you'll need to use Visual Studio and GibHub Extension for Visual Studio. You can download the extension here:
-1. https://visualstudio.github.com/
-1. Once you have the solution opened in Visual Studio, right-mouse-click on "MIM 2016 Sync Server" project in the Solution Explorer > Deploy > New Deployment
-
+* You can open the solution from GitHub or download a zip file containing the solution and then open it from Visual Studio.
+* If you plan to modify or contribute to the project, you'll need to use Visual Studio and GibHub Extension for Visual Studio. You can download the extension here: https://visualstudio.github.com/
+* Once you have the solution opened in Visual Studio, right-mouse-click on "MIM 2016 Sync Server" project in the Solution Explorer > Deploy > New Deployment
+* In the "Deploy to Resource Group" screen, enter the appropriate subscription, resource group information and click [Deploy]
+* Fill out the parameters and click [Save]. By default, the Edit parameter dialog box will show a list of suggested values. You are welcome to use alternate values. For pip_dns_prefix and storageAccount_name, replace the "[date]" with today's date so the result looks like for example: "mim20161212".
+* Enter the Admin password when prompted. This will be the password used to access the VM.
