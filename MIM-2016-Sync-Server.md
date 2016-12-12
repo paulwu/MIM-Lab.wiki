@@ -34,7 +34,7 @@ The solution consists of the following:
 * Verify the deployment by logging into Azure Portal > Resource Groups > MIM2016SyncServer. Examine the entries for PIP-DC-CORP and PIP-MIM-CORE to obtain their DNS name labels. You'll need them to RDP into the servers.
 
 ## Configuring DC-CORE
-* DC-CORE will be the domain controller. RDP into the VM using the credential you've created in the deployment steps.
+* DC-CORP will host AD DS, AD CS, DNS, and later on AD FS. RDP into the VM using the credential you've created in the deployment steps.
 * Copy of the PowerShell scripts from the Scripts\DC-CORP folder to the VM on C:\Scripts
 * Execute "DC-CORP - 1 - Install-WindowsFeature.ps1" from a PowerShell console. This will install the required Windows Features and SET static IP address for the server. You may lose RDP connection while this is run. Reconnect to VM if necessary.
 * Execute "DC-CORP - 2 - Install-ADDSForest.ps1" from a PowerShell console. This performs DCPROMO on the VM. At the end of the operation, the computer will reboot and you'll need to reconnect the RDP session.
@@ -50,3 +50,8 @@ The solution consists of the following:
 
 
 ## Configuring MIM-CORE
+* MIM-CORE will host the MIM Sync service and SQL. RDP into the VM using the credential you've created in the deployment steps.
+* Copy of the PowerShell scripts from the Scripts\MIM-CORE folder to the VM on C:\Scripts
+* Execute "MIM-CORE - 1 - Join Domain.ps1" from a PowerShell console. This script from join the VM to the CORP domain.  will install the required Windows Features and SET static IP address for the server. You may lose RDP connection while this is run. Reconnect to VM if necessary.
+
+
