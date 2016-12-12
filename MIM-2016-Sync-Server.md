@@ -28,6 +28,7 @@ The solution consists of the following:
 * Enter the Admin password when prompted. This will be the password used to access the VM.
   ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/5.VS%20Deploy5.jpg?raw=true)
 * The deployment can take up to 10 minutes. Once the deployment is completed, you'll see the following message in the Visual Studio output window:
+
   ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/6.VS%20Deploy6.jpg?raw=true)
 
 * Verify the deployment by logging into Azure Portal > Resource Groups > MIM2016SyncServer. Examine the entries for PIP-DC-CORP and PIP-MIM-CORE to obtain their DNS name labels. You'll need them to RDP into the servers.
@@ -42,6 +43,9 @@ The solution consists of the following:
 * Execute "DC-CORP - 4 - DNS and Accounts Prerequisite Tasks.ps1" from a PowerShell console. This script creates the necessary service accounts, groups, ACL, SPN, and DNS entries.
 
 * Execute "DC-CORP - 5 - Install AdcsCertificationAuthority.ps1" from a PowerShell console. This optional step configures AD CS.
+
+* Execute "DC-CORP - 6 - DC-CORP - 6 - Configure GPO.ps1" from a PowerShell console. This optional step configures GPO to trust MIM Portal.
+
 
 
 
