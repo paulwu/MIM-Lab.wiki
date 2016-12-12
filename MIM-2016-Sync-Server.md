@@ -1,12 +1,12 @@
 This solution builds the minimum setup for a functional MIM 2016 solution with the Synchronization Server module.
 The solution consists of the following:
 
-* 1 Virtual Network
-* 2 Virtual Machines
-* 1 Storage Account
-* 2 Network Interface Card
-* 1 Network Security Group
-* 2 Public IP Address
+* 1 Virtual Network - this is the VN that the two VMs will reside on
+* 2 Virtual Machines - one VM hosts AD DS, the other VM hosts the MIM Sync services
+* 1 Storage Account - used to store the VHDs for the VM
+* 2 Network Interface Card - each VM gets a NIC
+* 1 Network Security Group - the NSG controls access to the VN. At deploy time, we ask for your workstation's IP address so we can create an inbound security rule to allow you RDP access to the NICs on the VN.
+* 2 Public IP Address - one for each of the NIC so you can access them from the Internet
 
 ***
 
