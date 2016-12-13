@@ -54,7 +54,7 @@ The solution consists of the following:
 * Before you start, you'll need SQL 2014 and MIM 2016 installation image. You may be able to use a more recent version of SQL server but this installation script has only been tested on SQL 2014.
 * Copy of the PowerShell scripts from the Scripts\MIM-CORE folder to the VM on C:\Scripts
 * Execute "MIM-CORE - 1 - Join Domain.ps1" from a PowerShell console. This script from join the VM to the CORP domain. The VM will need to be restarted.
-* Execute "MIM-CORE - 2 - Install SQL.ps1" from a PowerShell console. You'll need to have the SQL 2014 Installation disk mounted on drive E:\ prior to executing the script. This script installs the SQL server.
-* Execute "MIM-CORE - 3 - Install-WindowsFeature.ps1" from a PowerShell console. This step installs SMTP-Server for relaying email messages.
+* Execute "MIM-CORE - 2 - Install-WindowsFeature.ps1" from a PowerShell console. This step installs .Net used by SQL and SMTP-Server for relaying email messages. This step can take up to 10 minutes.
+* Execute "MIM-CORE - 3 - Install SQL.ps1" from a PowerShell console. You'll need to have the SQL 2014 Installation disk mounted on drive E:\ prior to executing the script. This script installs the SQL server.
 
 
