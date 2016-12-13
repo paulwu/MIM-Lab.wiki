@@ -16,20 +16,20 @@ The solution consists of the following:
 * If you plan to modify or contribute to the project, you'll need to use Visual Studio and GibHub Extension for Visual Studio. You can download the extension here: https://visualstudio.github.com/
 * Once you have the solution opened in Visual Studio, right-mouse-click on "MIM 2016 Sync Server" project in the Solution Explorer > Deploy > New Deployment
 
-  ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/1.VS%20Deploy1.jpg?raw=true)
+  ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/1.VS%20Deploy1.jpg)
 
 * In the "Deploy to Resource Group" screen, enter the appropriate subscription, create a new resource group and click [Deploy]
-  ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/3.VS%20Deploy3.jpg?raw=true)
+  ![Deploy Pix 2](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/3.VS%20Deploy3.jpg)
 
 * Fill out the parameters and click [Save]. By default, the **Edit parameters** dialog box will show a list of suggested values. You can change the default values but you may need to modify the PowerShell scripts to reflect your alternate names. For pip_dns_prefix and storageAccount_name, replace the "[date]" with today's date so the result looks like for example: "mim20161212". The workstation_ip address should be the public facing IP address for your workstation computer so we can build an inbound security rule to allow RDP into the VMs. To see your public IP address, Bing "What's my IP".
 
-  ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/4.VS%20Deploy4.jpg?raw=true)
+  ![Deploy Pix 3](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/4.VS%20Deploy4.jpg)
 
 * Enter the Admin password when prompted. This will be the password used to access the VM.
-  ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/5.VS%20Deploy5.jpg?raw=true)
+  ![Deploy Pix 4](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/5.VS%20Deploy5.jpg)
 * The deployment can take up to 10 minutes. Once the deployment is completed, you'll see the following message in the Visual Studio output window:
 
-  ![Deploy Pix 1](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/6.VS%20Deploy6.jpg?raw=true)
+  ![Deploy Pix 5](https://github.com/paulwu/MIM-Lab/blob/master/MIM%202016%20Sync%20Server/MIM%202016%20Sync%20Server/Wiki/img/6.VS%20Deploy6.jpg)
 
 * Verify the deployment by logging into Azure Portal > Resource Groups > MIM2016SyncServer. Examine the entries for PIP-DC-CORP and PIP-MIM-CORE to obtain their DNS name labels. You'll need them to RDP into the servers.
 
