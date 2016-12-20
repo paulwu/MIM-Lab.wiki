@@ -35,7 +35,7 @@ The solution consists of the following:
 
 ## Configuring DC-CORE
 * DC-CORP will host AD DS, AD CS, DNS, and later on AD FS. RDP into the VM using the credential you've created in the deployment steps.
-* Copy of the PowerShell scripts from the Scripts\DC-CORP folder to the VM on C:\Scripts
+* Copy of the PowerShell scripts from the **MIM-Lab/MIM 2016 Sync Server/MIM 2016 Sync Server/Scripts/DC-CORP/** folder to the VM on C:\Scripts
 * Execute "DC-CORP - 1 - Install-WindowsFeature.ps1" from a PowerShell console. This will install the required Windows Features and SET static IP address for the server. You may lose RDP connection while this is run. Reconnect to VM if necessary.
 * Execute "DC-CORP - 2 - Install-ADDSForest.ps1" from a PowerShell console. This performs DCPROMO on the VM. At the end of the operation, the computer will reboot and you'll need to reconnect the RDP session.
 * Execute "DC-CORP - 3 - Finish-WindowsFeature.ps1" from a PowerShell console. This script installs the admin tools for DNS, AD CS, and AD FS. At the end of the operation, the computer will reboot and you'll need to reconnect the RDP session.
@@ -52,7 +52,7 @@ The solution consists of the following:
 ## Configuring MIM-CORE
 * MIM-CORE will host the MIM Sync service and SQL. RDP into the VM using the credential you've created in the deployment steps.
 * Before you start, you'll need SQL 2014 and MIM 2016 installation image. You may be able to use a more recent version of SQL server but this installation script has only been tested on SQL 2014.
-* Copy of the PowerShell scripts from the Scripts\MIM-CORE folder to the VM on C:\Scripts
+* Copy of the PowerShell scripts from the **MIM-Lab/MIM 2016 Sync Server/MIM 2016 Sync Server/Scripts/MIM-CORE/** folder to the VM on C:\Scripts
 * Execute "MIM-CORE - 1 - Join Domain.ps1" from a PowerShell console. This script from join the VM to the CORP domain. The VM will need to be restarted.
 * Execute "MIM-CORE - 2 - Install-WindowsFeature.ps1" from a PowerShell console. This step installs .Net used by SQL and SMTP-Server for relaying email messages. This step can take up to 10 minutes.
 * Execute "MIM-CORE - 3 - Install SQL.ps1" from a PowerShell console. You'll need to have the SQL 2014 Installation disk mounted on drive E:\ prior to executing the script. This script installs the SQL server.
